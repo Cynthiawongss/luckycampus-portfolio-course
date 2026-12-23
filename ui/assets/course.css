@@ -1,0 +1,34 @@
+@font-face{font-family:"ZCOOL KuaiLe";src:url(zcoolkuaile.ttf);font-display:swap}
+@font-face{font-family:Fredoka;src:url(fredoka.woff2);font-weight:700;font-display:swap}
+[hidden]{display:none!important}
+.top{background:white;backdrop-filter:none;padding-block:15px}
+.topin,.herogrid,.road,.qs,.tl,.game,.foot{max-width:1150px}
+.hero{padding-block:48px 54px}.hero .art{width:94%;max-width:465px;justify-self:center}
+.hero h1{margin:20px 0;line-height:1.16}.hero .chip{background:var(--lemon);transform:rotate(-2deg);font-size:16px}
+.en{font:700 1.14em/1 Fredoka;color:var(--pink)}.blue{color:var(--blue)}
+.actions{margin-top:26px;gap:16px}.actions .btn{padding:11px 25px;font-size:19px}
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.road{margin:0 auto;width:90%;padding:26px 0 50px}.road h2,.work h2{font-size:34px}
+#road{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:12px 8px 36px 0}
+.lesson{display:flex;align-items:center;gap:21px;background:color-mix(in srgb,var(--c) 12%,white);border:3px solid var(--ink);box-shadow:7px 7px 0 var(--c);padding:22px;border-radius:28px;text-decoration:none;color:inherit;transition:transform .18s}
+.lesson:hover{transform:translateY(-4px) rotate(-.6deg)}.lesson svg{width:88px;flex:none}
+.lesson h3{font-size:29px;line-height:1.25;margin:4px 0 8px}.lesson strong{font:700 18px Fredoka,sans-serif}.lesson small{font-size:15px;color:var(--soft);font-weight:700}
+.lesson .tags span{padding:2px 10px;background:white;border-radius:16px;font-size:15px;font-weight:700}
+details{background:var(--well);padding:16px 22px;border-radius:16px}summary{cursor:pointer;font-weight:800}details p{margin-top:12px}
+.box,.work .qs,.sheet{display:grid;gap:16px;align-content:start}.sheet,.result{border-radius:18px;padding:16px;background:white}.result{font-weight:700;white-space:pre-line;overflow-wrap:anywhere}
+.box .btn{font-size:16px;padding-inline:16px}.box .row{gap:12px}.box .btn[aria-pressed=true]{outline:2px solid var(--ink)}
+input,textarea,select{font:inherit;color:inherit;accent-color:var(--blue);max-width:100%}
+input:is([type=text],:not([type])),textarea,select{padding:9px 12px;border:2px solid var(--soft);border-radius:14px;background:white;width:100%}
+input[type=checkbox],input[type=radio]{width:21px;height:21px;vertical-align:middle}
+label{cursor:pointer;font-weight:600}label:has(input[type=radio]),label:has(input[type=checkbox]){display:inline-flex;gap:6px;align-items:center;min-height:44px}
+input[role=switch]{appearance:none;width:52px;border-radius:22px;height:30px;background:var(--soft);padding:4px;cursor:pointer}input[role=switch]:before{content:'';display:block;border-radius:50%;background:white;width:22px;height:22px}input[role=switch]:checked{background:var(--blue)}input[role=switch]:checked:before{margin-left:auto}
+.rest{text-align:center;font-weight:800;background:var(--well);padding:16px;border-radius:22px}
+.work{background:var(--well)}.foot a:not(.btn){color:var(--ink);font-weight:700}.foot{align-items:center}
+.pet{width:104px;display:block;margin:auto}.pet svg{display:block;width:100%}
+#touch{touch-action:pan-y;user-select:none;overflow:hidden;display:grid;place-items:center;min-height:192px;cursor:pointer;background:var(--card);border-radius:20px}
+.pets{display:grid;gap:10px}.pets.grid{grid-template-columns:repeat(3,1fr)}.pets button{font:inherit;cursor:pointer;background:white;border:2px solid var(--ink);border-radius:16px;padding:10px;color:inherit;font-weight:bold}.pets.list button{display:flex;align-items:center;gap:18px}.pets.list .pet{width:50px;margin:0}.pets.grid .pet{max-width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair .sheet{padding:12px}.board{display:grid;gap:12px;justify-items:center;text-align:center;background:white;border:3px solid var(--ink);border-radius:24px;padding:18px;overflow-wrap:anywhere}
+.board h3{font-size:23px}.check{padding-bottom:50px}.stamp{pointer-events:none;font-size:24px}.check label{min-height:54px}.btn.weak{background:white;box-shadow:none;border:2px solid var(--ink)}
+.seg{font-size:15px}.tl{margin-top:36px}.tl h3{font-size:16px}.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+@media(max-width:900px){.lesson{gap:10px;padding:15px}.lesson svg{width:65px}.topin{gap:8px}.tab{padding-right:10px}.hero h1{font-size:40px}.hero p.lead{font-size:17px}.hero .actions .btn{padding:10px 16px;font-size:16px}.hero{padding-block:34px}.lesson h3{font-size:24px}}
+@media(max-width:720px){#road{grid-template-columns:1fr;gap:18px}.hero .art{max-width:360px;width:88%}.hero{background-image:none}.herogrid{gap:34px}.hero .lead br{display:none}.hero:before{right:-24vw;top:10px}.hero:after{display:none}.hero h1{margin:14px 0}.hero .chip{font-size:14px}.qh{display:grid;grid-template-columns:44px 1fr;gap:8px}.qh .min{grid-column:2;justify-self:start;padding:2px 11px}.box{padding:14px}.pair{grid-template-columns:1fr}.tl h3{font-size:14px}.lesson .tags{gap:4px}.lesson .tags span{font-size:13px;padding:2px 5px}.top{position:static}.tabs{width:100%}.tab{flex:1;justify-content:center}.brand{display:none}.hero .actions{gap:10px}.box .btn{padding-inline:12px}.sheet{padding:12px}.pets.grid{grid-template-columns:1fr 1fr}.qh .no{height:41px;width:41px}.hero h1{font-size:clamp(32px,10vw,44px)}}
